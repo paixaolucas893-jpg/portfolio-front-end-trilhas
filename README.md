@@ -2,7 +2,7 @@
 
 Portfólio desenvolvido durante o Programa Trilhas Inova Maranhão para apresentar um pouco sobre mim, minhas habilidades e meus projetos.
 
-## Páginas
+# Páginas
 
 - Início
 - Sobre mim
@@ -10,7 +10,7 @@ Portfólio desenvolvido durante o Programa Trilhas Inova Maranhão para apresent
 - Meus projetos
 - Meus certificados
 
-## Projetos do Trilhas
+# Projetos do Trilhas
 
 - Desafio 1 — Portfólio
 - Desafio 2 — Formulário de inscrição
@@ -18,18 +18,22 @@ Portfólio desenvolvido durante o Programa Trilhas Inova Maranhão para apresent
 - Exercícios de JavaScript
 - Site de Jogos Clássicos
 
-## Tecnologias
+# Tecnologias
 
 - HTML
 - CSS
 - Flexbox
 - Grid
 
-## Como executar
+# Como executar
 
 Abra o arquivo `index.html` no navegador.
 
-## Autor
+# Portfólio publicado
+
+[Acessar meu portfólio](https://portfolio-front-end-trilhas.vercel.app)
+
+# Autor
 
 Lucas Paixão Pereira
 
